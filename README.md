@@ -35,7 +35,7 @@ git clone https://github.com/Motohiro-Oshima/of7_sprayoam_ic5h12.git
 cd of7_sprayoam_ic5h12
 ```
 
-## Copy the souce code ti user library
+## Copy the souce code to user library
 ```bash
 cp -r applications $WM_PROJECT_USER_DIR/
 cp -r src $WM_PROJECT_USER_DIR/
